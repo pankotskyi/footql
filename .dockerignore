@@ -1,0 +1,44 @@
+# ---------------------------------
+# Secrets and credentials
+# ---------------------------------
+.env
+.env.*
+airflow_settings.yaml
+*.p8
+*.pem
+*.key
+
+# ---------------------------------
+# Astro / Airflow (generated)
+# ---------------------------------
+astro
+airflow.db
+airflow.cfg
+logs/
+
+# ---------------------------------
+# Git and repo-only files
+# ---------------------------------
+.git
+.github/
+docs/
+eval/
+
+# ---------------------------------
+# Python
+# ---------------------------------
+.venv
+__pycache__/
+
+# ---------------------------------
+# dbt output (the dbt project itself stays in the image)
+# ---------------------------------
+transform/target/
+transform/dbt_packages/
+transform/logs/
+
+# ---------------------------------
+# Local data and OS files
+# ---------------------------------
+samples/
+.DS_Store

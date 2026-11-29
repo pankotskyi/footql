@@ -1,0 +1,51 @@
+# ---------------------------------
+# Secrets and credentials
+# ---------------------------------
+.env
+.env.*
+!.env.example
+airflow_settings.yaml
+*.p8
+*.pem
+*.key
+
+# ---------------------------------
+# Astro / Airflow (generated)
+# ---------------------------------
+.git
+astro
+.astro/standalone/
+.astro/worktrees/
+.astro/*.local.yml
+.astro/*.local.yaml
+**/.astro/dbt_metadata.json
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+
+# ---------------------------------
+# Python
+# ---------------------------------
+.venv
+__pycache__/
+
+# ---------------------------------
+# dbt output
+# ---------------------------------
+transform/target/
+transform/dbt_packages/
+transform/logs/
+logs/
+
+# ---------------------------------
+# Local data
+# ---------------------------------
+samples/
+
+# ---------------------------------
+# OS and editors
+# ---------------------------------
+.DS_Store
+.vscode/
+.idea/

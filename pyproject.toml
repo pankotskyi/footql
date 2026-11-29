@@ -1,0 +1,18 @@
+[project]
+name = "footql"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "snowflake-connector-python>=5.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "dbt-snowflake>=1.12.5",
+    "pre-commit>=4.7.0",
+    "ruff>=0.17.6",
+    "sqlfluff>=4.5.0",
+    "sqlfluff-templater-dbt>=4.5.0",
+]
